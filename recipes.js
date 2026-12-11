@@ -6,4 +6,5 @@ const PASSWORD_HASH = "bec385de658e17f92027f04bc6925e2a22670a9800c9cceb2ffc88b0d
 const RECIPES = [
   { title: "Butternut Squash Soup",     category: "Not Pasta",  file: "Butternut_Squash_Soup.pdf" },
   { title: "Carbonara",     category: "Pasta",  file: "Carbonara.pdf" },
+  { title: "Sausage Pasta",     category: "Pasta",  file: "Sausage_Pasta.pdf" },
 ];
