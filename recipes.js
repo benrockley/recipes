@@ -9,4 +9,5 @@ const RECIPES = [
   { title: "Sausage Pasta",     category: "Pasta",  file: "Sausage_Pasta.pdf" },
   { title: "Chicken Curry",     category: "Not Pasta",  file: "Chicken_Curry.pdf" },
   { title: "Naan Bread",     category: "Not Pasta",  file: "Naan_Bread.pdf" },
+  { title: "Chicken and Rice",     category: "Not Pasta",  file: "Chicken_and_Rice.pdf" }
 ];
