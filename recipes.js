@@ -8,4 +8,5 @@ const RECIPES = [
   { title: "Carbonara",     category: "Pasta",  file: "Carbonara_Recipe.pdf" },
   { title: "Sausage Pasta",     category: "Pasta",  file: "Sausage_Pasta.pdf" },
   { title: "Chicken Curry",     category: "Not Pasta",  file: "Chicken_Curry.pdf" },
+  { title: "Naan Bread",     category: "Not Pasta",  file: "Naan_Bread.pdf" },
 ];
